@@ -1,2 +1,2 @@
-Tips
+Tips:
 "add autocomplete":https://github.com/Fumster/Minishell/wiki/add-autocomplete-to-git

@@ -1,0 +1,1 @@
+bq. to add autocomplete of git add to ~/.zshrc <pre>autoload -Uz compinit && compinit</pre> and reload your terminal

@@ -1,17 +1,4 @@
-# 09_minishell
-
-# Парсер
-
-Задача парсера - разделить вводимые данные на токены (то есть на команды с аргументами)
-
-Лексер - функция, которая получает из строки токены. 
-
-
-Односвязный список в котором будут слова, как связано и с чем
-
-
-
-## Разрешенные функции в проекте
+Разрешенные функции в проекте
 | Функции для minishell | Инструкция | Link |
 | --- | --- | --- |
 | readline (const char *prompt); | Получает данные из командной строки, сохраняет историю, можно обращаться к историческим командам, для введенных char выделяет память через malloc (т.е. надо будет эту память потом освободить) _ENG: readline will read a line from the terminal and return it, using prompt as a prompt. If prompt is NULL or the empty string, no prompt is issued. The line returned is allocated with malloc(3); the caller must free it when finished. The line returned has the final newline removed, so only the text of the line remains. readline offers editing capabilities while the user is entering the line. By default, the line editing commands are similar to those of emacs. A vi-style line editing interface is also available_ | https://www.opennet.ru/man.shtml?topic=readline&category=3&russian=2 |
